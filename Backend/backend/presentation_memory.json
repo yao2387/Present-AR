@@ -1,0 +1,126 @@
+{
+  "slides": [
+    {
+      "slide_number": 1,
+      "core_idea": "Introduce a talk on enhancing everyday routines using wearable displays.",
+      "key_points": [
+        "Title: Augmenting Routines with Wearable Displays",
+        "Presenter: Ashwin Ram, Postdoc @ UdS",
+        "Background image of people walking while looking at phones hints at current heads‑down habits"
+      ],
+      "meaning": "Sets the stage: today’s routines are dominated by phone use; the talk proposes wearables as a better, heads‑up alternative."
+    },
+    {
+      "slide_number": 2,
+      "core_idea": "Model how phones split attention between primary and secondary tasks using threaded cognition.",
+      "key_points": [
+        "P = primary task thread; S = secondary task thread",
+        "Green box indicates the typical operating region with phones",
+        "Red boxes depict overload when either thread dominates",
+        "Based on Salvucci & Taatgen’s threaded cognition theory (2008)"
+      ],
+      "meaning": "Provides a theoretical basis for the problem: phone interactions compete with ongoing tasks, creating tight cognitive scheduling and potential overload."
+    },
+    {
+      "slide_number": 3,
+      "core_idea": "Demonstrate Layered Serial Visual Presentation (LSVP) for on‑the‑go learning via smart glasses.",
+      "key_points": [
+        "AR overlay of a lung diagram placed in the real world",
+        "Labels appear clearly and minimally while walking",
+        "Video mode optimized for optical head‑mounted displays"
+      ],
+      "meaning": "Shows how carefully staged visuals can let users learn while staying mobile and aware of their surroundings."
+    },
+    {
+      "slide_number": 4,
+      "core_idea": "LSVP yields measurable learning and mobility benefits.",
+      "key_points": [
+        "56% better immediate recall",
+        "17% better delayed recall",
+        "5.6% faster walking speed while learning"
+      ],
+      "meaning": "Presents evidence that the proposed AR technique improves both knowledge retention and real‑world performance."
+    },
+    {
+      "slide_number": 5,
+      "core_idea": "Everyday moments—commuting, chores—are target contexts for augmentation.",
+      "key_points": [
+        "Crowded commute and transit scenes",
+        "Household tasks like laundry and folding clothes",
+        "Idle or low‑engagement times ripe for micro‑assistance"
+      ],
+      "meaning": "Identifies common routines where wearable displays can add value without requiring dedicated attention."
+    },
+    {
+      "slide_number": 6,
+      "core_idea": "Phones encourage a heads‑down posture and reduced situational engagement.",
+      "key_points": [
+        "Highlighted slouched spine and bent neck while using a phone",
+        "Cites prior work (e.g., Appel et al., 2019)",
+        "Contrast with more active, upright posture sought"
+      ],
+      "meaning": "Motivates shifting from phone‑centric interaction toward heads‑up wearables for healthier, safer behavior."
+    },
+    {
+      "slide_number": 7,
+      "core_idea": "Multitasking with phones fragments attention between primary and secondary tasks.",
+      "key_points": [
+        "Walking as the primary task",
+        "Phone interaction as the secondary task",
+        "Callout: “Multitasking leads to fragmented attention” (Oulasvirta et al., 2005)"
+      ],
+      "meaning": "States the central usability problem that the research aims to mitigate: divided attention in mobile contexts."
+    },
+    {
+      "slide_number": 8,
+      "core_idea": "Research sits at the intersection of wearable computing, human behavior modeling, and intelligent systems.",
+      "key_points": [
+        "Venn diagram with three areas: Wearable Computing, Human Cognitive & Behaviour Modelling, Intelligent Systems",
+        "Overlap highlights integrative approach"
+      ],
+      "meaning": "Defines the conceptual foundation guiding the work and the disciplines it bridges."
+    },
+    {
+      "slide_number": 9,
+      "core_idea": "Illustration of a heads‑up wearable assistant that preserves posture and offers glanceable AR prompts.",
+      "key_points": [
+        "User wearing optical head‑mounted display and headphones",
+        "AR card suggests a nearby shop with confirm action",
+        "Emphasis on upright posture and hands‑free use"
+      ],
+      "meaning": "Conveys how wearables can support situationally aware, low‑friction interactions compared to phones."
+    },
+    {
+      "slide_number": 10,
+      "core_idea": "Portfolio of projects advancing on‑the‑go assistance and learning with wearables.",
+      "key_points": [
+        "Learning from videos on the go (UbiComp ’21)",
+        "Digital wellbeing on the go—Mindful Moments (award, DIS ’22)",
+        "LLM‑based wearable assistants (DIS ’24)",
+        "Enhancing audiobooks with generative AI (CHI ’24)"
+      ],
+      "meaning": "Summarizes prior contributions to establish credibility and scope of the research agenda."
+    },
+    {
+      "slide_number": 11,
+      "core_idea": "Position projects along a spectrum of secondary‑task complexity during walking.",
+      "key_points": [
+        "Primary task: walking",
+        "Mindful Moments: low‑complexity breath guidance (DIS ’22)",
+        "LSVP: higher‑complexity learning overlays (IMWUT ’21)"
+      ],
+      "meaning": "Frames the work as exploring how much cognitive load wearables can add without harming ongoing activities."
+    },
+    {
+      "slide_number": 12,
+      "core_idea": "Introduce LSVP: a method that layers and sequences visuals for effective on‑the‑go learning in HMDs.",
+      "key_points": [
+        "Graphics progressively add labels and parts of an illustration",
+        "Aimed at optical head‑mounted displays",
+        "Goal: effective, glanceable video learning while moving"
+      ],
+      "meaning": "Formally presents the design principle underpinning the learning approach evaluated earlier."
+    }
+  ],
+  "overall_summary": "The presentation argues that everyday routines dominated by heads‑down phone use fragment attention and promote poor posture, and that wearable displays can augment these moments with heads‑up, glanceable assistance. Grounded in threaded cognition, the work explores designs that respect primary tasks like walking while adding secondary experiences ranging from mindful breathing to learning from videos. Through the Layered Serial Visual Presentation technique and related projects, empirical results show improved recall and mobility, outlining a broader research program at the intersection of wearable computing, human behavior modeling, and intelligent systems."
+}

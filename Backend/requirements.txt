@@ -1,0 +1,10 @@
+openai
+python-dotenv
+sentence-transformers
+keyboard
+RealtimeSTT
+pandas
+numpy
+ollama
+faiss-cpu
+torchaudio

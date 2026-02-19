@@ -1,0 +1,785 @@
+,gesture_id,sample,video_id,video_name
+0,t0001_0_0,just north of the border,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+1,t0001_0_1,like me,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+2,t0001_0_2,"fauna, flora. It's got water",v111,Listing_t0006_0_3_bh_count_sway
+3,t0001_1_0,that in my,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+4,t0001_1_1,one day of,v034,Discourse_t0009_0_1_oh_finger_highlight
+5,t0001_1_2,the main group,v200,Quantification_t0009_13_0_oh_palm_front_wave
+6,t0001_1_3,"by kidnapping, by extortion, by getting into the drug trade, by illegal mining",v115,Listing_t0008_23_0_bh_finger_to_finger_count_thrice
+7,t0001_3_0,trying to help resolve,v063,Emphasis_t0005_9_3_bh_finger_chest_rotate_twice
+8,t0001_3_1,part of that,v341,Uncertainty_t0009_7_1_oh_palm_front_up_forward
+9,t0001_3_2,gigantic trees,v203,Quantification_t0009_4_2_bh_palm_outward
+10,t0001_4_0,a sign,v277,Symbolise_t0001_4_0_bh_show_signboard
+11,t0001_4_1,"Well, we got",v020,Contrast_t0009_4_5_bh_palms_showout
+12,t0001_6_0,But,v141,Other-reference_t0008_21_0_oh_palm_up_side
+13,t0001_6_1,very far away,v191,Quantification_t0007_16_0_bh_show_increase
+14,t0001_6_2,don't really understand it,v343,Uncertainty_t0010_22_1_oh_palm_inward_approximate
+15,t0001_7_0,"why they had joined the guerrillas, why the left the guerrillas",v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+16,t0001_7_1,"what their dreams were, what their frustrations were",v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+17,t0001_7_2,underlying insight,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+18,t0001_7_3,guided this,v277,Symbolise_t0001_4_0_bh_show_signboard
+19,t0001_7_4,them talk to themselves,v185,Quantification_t0004_8_2_bh_palm_slant_count_side_to_side
+20,t0001_7_5,the guerrillas in the jungle,v125,Other-reference_t0001_7_5_bh_palm_up_point_audience
+21,t0001_7_6,"their stories, or stories similar to theirs",v274,Self-reference_t0009_8_2_bh_palm_flat_self
+22,t0001_9_0,"what their family was going to be like, what their kids' names would be, how their life would be when they left",v185,Quantification_t0004_8_2_bh_palm_slant_count_side_to_side
+23,t0001_9_1,But it turns out,v034,Discourse_t0009_0_1_oh_finger_highlight
+24,t0001_9_2,very far away,v334,Temporal_reference_t0007_10_2_oh_hand_to_out
+25,t0001_10_0,she just left,v194,Quantification_t0008_16_3_bh_palm_up_sway
+26,t0001_10_1,"far away, many,  many kilometers",v203,Quantification_t0009_4_2_bh_palm_outward
+27,t0001_10_2,when he heard her,v090,Emphasis_t0009_8_4_oh_flat_forward_shake
+28,t0001_10_3,What am I doing here?,v026,Discourse_t0004_12_1_bh_palm_up_sway_question
+29,t0001_10_4,to get out,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+30,t0001_12_0,"She had been recruited when she was 15, and she left when she was 17,",v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+31,t0001_12_1,so there were a lot of other,v163,Progression_t0004_4_0_bh_palm_rotate_chest
+32,t0001_12_2,our radio strategy,v155,Progression_t0001_12_2_bh_step_up_down
+33,t0001_12_3,in the lower ranks,v277,Symbolise_t0001_4_0_bh_show_signboard
+34,t0001_15_0,since this,v334,Temporal_reference_t0007_10_2_oh_hand_to_out
+35,t0001_15_1,from army to army,v204,Relativity_t0001_15_1_bh_alternate_strike
+36,t0001_15_2,about the universal values,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+37,t0001_18_0,What happened later,v141,Other-reference_t0008_21_0_oh_palm_up_side
+38,t0001_18_1,who came out,v300,Symbolise_t0006_16_4_rounded_us_up
+39,t0001_18_2,in and around,v339,Uncertainty_t0001_18_2_bh_in_an_around
+40,t0001_19_0,a message,v275,Symbolise_t0001_19_0_show_message
+41,t0001_19_1,"notes saying, get out.",v276,Symbolise_t0001_19_1_show_writing
+42,t0001_19_2,Some of them were toys. Some of them were candy.,v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+43,t0001_21_0,"Well, if there's",v020,Contrast_t0009_4_5_bh_palms_showout
+44,t0001_21_1,completely changed,v156,Progression_t0001_21_1_bh_palm_reverse_rotate
+45,t0001_22_0,You can see,v239,Relativity_t0008_0_0_oh_palm_up_push
+46,t0001_22_1,were placed in many different,v188,Quantification_t0006_0_2_bh_palm_down_outward_sway
+47,t0001_22_2,we did mothers around Christmastime. Now let's talk about the rest of the people,v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+48,t0001_22_3,really well,v065,Emphasis_t0006_17_0_oh_fist_forward
+49,t0001_22_4,unifying moment,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+50,t0001_23_0,all different types of,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+51,t0001_23_1,saving a place for you,v147,Other-reference_t0009_18_3_oh_palm_down_side
+52,t0001_24_0,what we do,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+53,t0001_25_0,If that is,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+54,t0001_25_1,my behalf,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+55,t0001_25_2,all the colleagues,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+56,t0001_25_3,"if you want to change the world, or if you want to achieve peace",v178,Progression_t0009_9_4_bh_palm_slant_forward_shake
+57,t0002_0_0,I broke into,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+58,t0002_0_1,I had just,v295,Symbolise_t0005_0_6_bh_palm_chest_rotate
+59,t0002_0_2,I had been visiting,v205,Relativity_t0002_0_2_bh_center_to_out
+60,t0002_0_3,on the front,v251,Relativity_t0009_18_5_bh_palm_forward
+61,t0002_0_4,and don't bother,v186,Quantification_t0005_0_2_bh_palm_up_sway
+62,t0002_0_5,scales meet,v224,Relativity_t0006_12_3_bh_palm_toward_each_other
+63,t0002_0_6,it was very cold,v278,Symbolise_t0002_0_6_feel_cold
+64,t0002_0_7,fumbling in my pockets,v279,Symbolise_t0002_0_7_check_pockets
+65,t0002_0_8,could see them through,v087,Emphasis_t0009_26_1_oh_finger_point_forward
+66,t0002_0_9,lying on the,v280,Symbolise_t0002_0_9_flat_surface
+67,t0002_2_0,"figured, under the circumstances",v175,Progression_t0008_16_1_bh_palm_up_rotate
+68,t0002_2_1,raises your,v207,Relativity_t0002_2_1_bh_palm_up_raise
+69,t0002_2_2,worrying about the,v293,Symbolise_t0004_0_1_head_scratch
+70,t0002_2_3,hole in the window,v285,Symbolise_t0002_2_3_hole
+71,t0002_2_4,I had to call,v286,Symbolise_t0002_2_4_show_phone
+72,t0002_2_5,with all the,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+73,t0002_2_6,I didn't know it was cloudy because my thinking was cloudy,v249,Relativity_t0009_15_1_bh_palm_down_side_push
+74,t0002_3_0,raced home,v294,Symbolise_t0005_0_5_movement_side_to_side
+75,t0002_3_1,raced back to,v208,Relativity_t0002_3_1_movement_other_side
+76,t0002_3_2,I made it just in time,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+77,t0002_3_3,stuck in the back,v229,Relativity_t0006_4_4_oh_inward
+78,t0002_3_4,in a seat that,v050,Emphasis_t0002_3_4_oh_palm_facing_out_highlight
+79,t0002_4_0,prospective hindsight,v003,Contrast_t0002_4_0_oh_out_to_center
+80,t0002_4_1,a disaster,v287,Symbolise_t0002_4_1_show_disaster
+81,t0002_4_2,come in,v294,Symbolise_t0005_0_5_movement_side_to_side
+82,t0002_4_3,look ahead,v225,Relativity_t0006_15_1_bh_palm_forward_push
+83,t0002_4_4,try to figure,v225,Relativity_t0006_15_1_bh_palm_forward_push
+84,t0002_5_0,"Some of them are obvious, some of them are not so obvious",v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+85,t0002_5_1,designate a place,v083,Emphasis_t0009_12_3_bh_open_forward_shake
+86,t0002_5_2,a structure in the brain,v326,Symbolise_t0010_29_0_oh_finger_point_head
+87,t0002_5_3,"where the well is, where fish can be found, that stand of fruit trees",v109,Listing_t0004_0_5_bh_alternate_and_sway_count
+88,t0002_5_4,where the friendly and enemy tribes live,v004,Contrast_t0002_5_4_bh_alternate_side
+89,t0002_7_0,designate a spot,v127,Other-reference_t0002_7_0_bh_palm_facing_out_sway
+90,t0002_7_1,by the door,v132,Other-reference_t0004_29_2_bh_show_behind
+91,t0002_7_2,a decorative bowl,v288,Symbolise_t0002_7_2_show_bowl
+92,t0002_7_3,a particular drawer,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+93,t0002_7_4,a particular table,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+94,t0002_7_5,to yourself,v020,Contrast_t0009_4_5_bh_palms_showout
+95,t0002_7_6,are lost or stolen,v209,Relativity_t0002_7_6_bh_side_tilt
+96,t0002_9_0,very particular,v034,Discourse_t0009_0_1_oh_finger_highlight
+97,t0002_9_1,So suppose you,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+98,t0002_9_2,"the doctor says, I just got your lab work back",v289,Symbolise_t0002_9_2_see_report
+99,t0002_9_3,the doctor says,v289,Symbolise_t0002_9_2_see_report
+100,t0002_9_4,help you lower your,v210,Relativity_t0002_9_4_bh_up_down_show_reduce
+101,t0002_11_0,what kind of crazy,v281,Symbolise_t0002_11_0_oh_hit_head
+102,t0002_11_1,should be one,v037,Discourse_t0009_3_2_oh_finger_shake
+103,t0002_11_2,something to me,v261,Self-reference_t0002_11_2_bh_bring_inwards
+104,t0002_11_3,it's not the doctor's fault,v120,Negation_t0008_1_0_bh_palm_facing_shake
+105,t0002_11_4,like me,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+106,t0002_11_5,the underlying mechanisms,v282,Symbolise_t0002_11_5_bh_underlying
+107,t0002_11_6,300,v251,Relativity_t0009_18_5_bh_palm_forward
+108,t0002_12_0,ran through,v245,Relativity_t0008_8_6_bh_fist_side
+109,t0002_12_1,300,v104,Enumeration_t0008_25_3_oh_three_finger_forward
+110,t0002_12_2,before one,v034,Discourse_t0009_0_1_oh_finger_highlight
+111,t0002_12_3,or other,v179,Quantification_t0002_12_3_bh_side_shake
+112,t0002_12_4,"Well, OK",v020,Contrast_t0009_4_5_bh_palms_showout
+113,t0002_12_5,But you should ask,v034,Discourse_t0009_0_1_oh_finger_highlight
+114,t0002_12_6,Tell me about the,v048,Emphasis_t0002_12_6_bh_center_to_out
+115,t0002_13_0,"debilitating muscle and joint pain, gastrointestinal distress",v111,Listing_t0006_0_3_bh_count_sway
+116,t0002_13_1,not very likely,v120,Negation_t0008_1_0_bh_palm_facing_shake
+117,t0002_13_2,But wait a minute,v127,Other-reference_t0002_7_0_bh_palm_facing_out_sway
+118,t0002_13_3,work through this,v157,Progression_t0002_13_3_bh_finger_shuffle
+119,t0002_13_4,the chain of,v185,Quantification_t0004_8_2_bh_palm_slant_count_side_to_side
+120,t0002_13_5,300 people,v180,Quantification_t0002_13_5_oh_side_palm_raise
+121,t0002_13_6,One person,v034,Discourse_t0009_0_1_oh_finger_highlight
+122,t0002_13_7,five percent of those,v180,Quantification_t0002_13_5_oh_side_palm_raise
+123,t0002_13_8,that's 15 people,v205,Relativity_t0002_0_2_bh_center_to_out
+124,t0002_13_9,to be harmed by the drug than you are to be helped by the drug,v001,Contrast_t0002_13_9_bh_finger_side_to_side
+125,t0002_14_0,this conversation,v251,Relativity_t0009_18_5_bh_palm_forward
+126,t0002_14_1,requires it,v251,Relativity_t0009_18_5_bh_palm_forward
+127,t0002_14_2,to begin the conversation,v253,Relativity_t0009_20_2_bh_palm_up_rotate
+128,t0002_14_3,49,v035,Discourse_t0009_15_3_bh_rotate_forward
+129,t0002_15_0,"erectile dysfunction, urinary incontinence, rectal tearing, fecal incontinence",v111,Listing_t0006_0_3_bh_count_sway
+130,t0002_15_1,they'll only,v340,Uncertainty_t0002_15_1_bh_center_show_approximate
+131,t0002_15_2,push the conversation forward,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+132,t0002_16_0,"a shorter life that's pain-free, or a longer life that",v002,Contrast_t0002_16_0_bh_alternate_far_side
+133,t0002_16_1,change your,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+134,t0002_16_2,shut down,v201,Quantification_t0009_16_0_palm_down_sway
+135,t0002_16_3,Face-to-face,v016,Contrast_t0009_25_3_oh_other_self
+136,t0002_16_4,"your digestive system, or your libido, or your immune system",v108,Listing_t0002_16_4_bh_palm_show_count_thrice
+137,t0002_16_5,on those things,v248,Relativity_t0009_12_0_oh_palm_down_shake
+138,t0002_16_6,the lion's lunch,v126,Other-reference_t0002_16_6_bh_side_shake
+139,t0002_16_7,none of those things matter,v120,Negation_t0008_1_0_bh_palm_facing_shake
+140,t0002_17_0,important point,v049,Emphasis_t0002_17_0_bh_palm_together_center
+141,t0002_17_1,I got back,v206,Relativity_t0002_17_1_bh_palm_bring_inwards
+142,t0002_17_2,install,v283,Symbolise_t0002_17_2_oh_raise_up
+143,t0002_17_3,easy to remember,v284,Symbolise_t0002_17_3_oh_palm_head_to_out
+144,t0003_0_0,a column of,v251,Relativity_t0009_18_5_bh_palm_forward
+145,t0003_0_1,making their way through,v290,Symbolise_t0003_0_1_making_way
+146,t0003_0_2,to help protect,v178,Progression_t0009_9_4_bh_palm_slant_forward_shake
+147,t0003_1_0,amongst many other,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+148,t0003_1_1,running into,v158,Progression_t0003_1_1_oh_palm_self_out
+149,t0003_1_2,One of the people,v199,Quantification_t0009_10_0_oh_palm_up_side
+150,t0003_1_3,making their way,v294,Symbolise_t0005_0_5_movement_side_to_side
+151,t0003_1_4,And what was remarkable,v017,Contrast_t0009_26_0_bh_flat_forward_shake
+152,t0003_1_5,by sheer coincidence,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+153,t0003_1_6,on his helmet,v315,Symbolise_t0007_18_1_oh_point_head
+154,t0003_1_7,the whole scene,v133,Other-reference_t0004_5_3_oh_palm_slant_outward
+155,t0003_3_0,There's a love there,v073,Emphasis_t0007_7_3_bh_palm_inward_shake
+156,t0003_3_1,why is it that I don't have,v053,Emphasis_t0003_3_1_oh_palm_chest_shake
+157,t0003_3_2,they give,v089,Emphasis_t0009_4_1_oh_pinched_down_shake
+158,t0003_3_3,themselves,v263,Self-reference_t0004_10_2_oh_fist_chest_self
+159,t0003_3_4,so that others may,v088,Emphasis_t0009_26_2_oh_finger_down_shake
+160,t0003_3_5,we give,v221,Relativity_t0005_7_2_oh_finger_point_other_side
+161,t0003_3_6,sacrifice others,v153,Other-reference_t0009_6_2_oh_pointing_side
+162,t0003_3_7,so that we may,v262,Self-reference_t0003_4_0_oh_finger_self
+163,t0003_4_0,have it backwards,v291,Symbolise_t0003_4_0_oh_palm_backwards
+164,t0003_4_1,where do people like this come from?,v073,Emphasis_t0007_7_3_bh_palm_inward_shake
+165,t0003_4_2,my initial,v073,Emphasis_t0007_7_3_bh_palm_inward_shake
+166,t0003_4_3,they're just better,v172,Progression_t0007_4_1_bh_palm_up_rotate_chest
+167,t0003_4_4,that's why they're,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+168,t0003_4_5,are attracted to,v141,Other-reference_t0008_21_0_oh_palm_up_side
+169,t0003_4_6,this concept of,v163,Progression_t0004_4_0_bh_palm_rotate_chest
+170,t0003_4_7,get the environment right,v089,Emphasis_t0009_4_1_oh_pinched_down_shake
+171,t0003_4_8,has the capacity,v053,Emphasis_t0003_3_1_oh_palm_chest_shake
+172,t0003_4_9,others have that,v199,Quantification_t0009_10_0_oh_palm_up_side
+173,t0003_6_0,the problem,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+174,t0003_6_1,concepts of,v292,Symbolise_t0003_6_1_oh_head_concepts
+175,t0003_6_2,say to you,v130,Other-reference_t0003_6_2_oh_palm_point_audience
+176,t0003_6_3,Trust me,v263,Self-reference_t0004_10_2_oh_fist_chest_self
+177,t0003_6_4,two people to cooperate,v095,Enumeration_t0003_6_4_oh_finger_point_two_audience
+178,t0003_6_5,how it works,v193,Quantification_t0008_0_1_bh_palm_up_show
+179,t0003_6_6,It's a feeling,v163,Progression_t0004_4_0_bh_palm_rotate_chest
+180,t0003_8_0,It means I can,v159,Progression_t0003_8_0_oh_palm_up_forward
+181,t0003_8_1,within my,v328,Temporal reference_t0009_10_1_oh_palm_forward_down_shake
+182,t0003_8_2,watch for,v016,Contrast_t0009_25_3_oh_other_self
+183,t0003_8_3,each other,v016,Contrast_t0009_25_3_oh_other_self
+184,t0003_8_4,trust you,v239,Relativity_t0008_0_0_oh_palm_up_push
+185,t0003_9_0,ups and downs,v006,Contrast_t0003_9_0_oh_palm_facing_in_chest_up_down
+186,t0003_9_1,new technology,v239,Relativity_t0008_0_0_oh_palm_up_push
+187,t0003_9_2,obsolete overnight.,v211,Relativity_t0003_9_2_oh_snap
+188,t0003_9_3,that is sometimes trying,v053,Emphasis_t0003_3_1_oh_palm_chest_shake
+189,t0003_10_0,no control,v188,Quantification_t0006_0_2_bh_palm_down_outward_sway
+190,t0003_10_1,a constant,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+191,t0003_10_2,only variable,v037,Discourse_t0009_3_2_oh_finger_shake
+192,t0003_10_3,safety and lives,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+193,t0003_10_4,so that the people remain,v128,Other-reference_t0003_10_4_oh_finger_side_refer_other
+194,t0003_12_0,lose my,v262,Self-reference_t0003_4_0_oh_finger_self
+195,t0003_12_1,The reason,v020,Contrast_t0009_4_5_bh_palms_showout
+196,t0003_12_2,because they necessarily,v020,Contrast_t0009_4_5_bh_palms_showout
+197,t0003_13_0,we are forced,v271,Self-reference_t0008_24_0_oh_palm_pointed_self
+198,t0003_13_1,from each other,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+199,t0003_13_2,that inherently,v186,Quantification_t0005_0_2_bh_palm_up_sway
+200,t0003_13_3,feel safe,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+201,t0003_13_4,naturally combine,v068,Emphasis_t0006_8_2_oh_palm_slant_strike
+202,t0003_13_5,our talents and our strengths and work tirelessly,v051,Emphasis_t0003_13_5_oh_palm_side_rotate_count
+203,t0003_13_6,I can give,v053,Emphasis_t0003_3_1_oh_palm_chest_shake
+204,t0003_15_0,if you had,v130,Other-reference_t0003_6_2_oh_palm_point_audience
+205,t0003_15_1,Then why do we,v020,Contrast_t0009_4_5_bh_palms_showout
+206,t0003_15_2,a policy,v065,Emphasis_t0006_17_0_oh_fist_forward
+207,t0003_16_0,"In fact,",v082,Emphasis_t0008_8_4_oh_pinched_down_strike
+208,t0003_16_1,come home,v183,Quantification_t0004_4_7_bh_showing_big
+209,t0003_16_2,complete opposite,v221,Relativity_t0005_7_2_oh_finger_point_other_side
+210,t0003_16_3,this is the reason,v053,Emphasis_t0003_3_1_oh_palm_chest_shake
+211,t0003_16_4,"such a visceral hatred, anger",v091,Emphasis_t0010_11_0_oh_palm_up_downward_strike
+212,t0003_16_5,disproportionate,v203,Quantification_t0009_4_2_bh_palm_outward
+213,t0003_18_0,a large,v080,Emphasis_t0008_4_0_oh_thumb_index_pinch_forward
+214,t0003_18_1,was hit very hard,v052,Emphasis_t0003_18_1_oh_spank
+215,t0003_18_2,lost 30 percent of their orders overnight,v233,Relativity_t0007_10_1_bh_palm_outward_sway
+216,t0003_19_0,"so, like so many",v159,Progression_t0003_8_0_oh_palm_up_forward
+217,t0003_19_1,simply reduce,v181,Quantification_t0003_19_1_oh_palm_slant_carefree
+218,t0003_19_2,four weeks of,v103,Enumeration_t0008_25_2_oh_four_finger_forward
+219,t0003_21_0,quite spontaneously,v194,Quantification_t0008_16_3_bh_palm_up_sway
+220,t0003_21_1,trading with each other,v005,Contrast_t0003_21_1_bh_palm_alternate_forward
+221,t0003_21_2,that somebody else,v221,Relativity_t0005_7_2_oh_finger_point_other_side
+222,t0003_21_3,It is not,v071,Emphasis_t0007_3_0_oh_pinched_forward_shake
+223,t0003_21_4,at the seniormost,v198,Quantification_t0008_8_5_palm_down_up
+224,t0003_21_5,absolutely not,v081,Emphasis_t0008_8_0_oh_finger_shake_sideways
+225,t0003_22_0,over us,v262,Self-reference_t0003_4_0_oh_finger_self
+226,t0003_22_1,we would not,v262,Self-reference_t0003_4_0_oh_finger_self
+227,t0003_22_2,bottoms of,v091,Emphasis_t0010_11_0_oh_palm_up_downward_strike
+228,t0003_22_3,left of them,v129,Other-reference_t0003_22_3_oh_pinch_other_side_strike
+229,t0003_22_4,right of them,v199,Quantification_t0009_10_0_oh_palm_up_side
+230,t0003_23_0,who were out,v142,Other-reference_t0008_8_3_oh_palm_down_forward
+231,t0003_23_1,let his,v064,Emphasis_t0006_13_1_oh_palm_slant_step
+232,t0003_23_2,they went back out,v153,Other-reference_t0009_6_2_oh_pointing_side
+233,t0003_24_0,our people,v160,Progression_t0004_0_3_oh_palm_rotate_side
+234,t0003_24_1,for us,v262,Self-reference_t0003_4_0_oh_finger_self
+235,t0003_25_0,vision comes to life,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+236,t0003_25_1,Why would you do that?,v025,Discourse_t0003_25_1_oh_why
+237,t0004_0_0,For a really,v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+238,t0004_0_1,to be honest,v293,Symbolise_t0004_0_1_head_scratch
+239,t0004_0_2,was quite afraid,v193,Quantification_t0008_0_1_bh_palm_up_show
+240,t0004_0_3,year after year,v160,Progression_t0004_0_3_oh_palm_rotate_side
+241,t0004_0_4,have risen,v212,Relativity_t0004_0_4_bh_palm_up_downward_strike
+242,t0004_0_5,"in the United States, in Britain, and across the Western world",v109,Listing_t0004_0_5_bh_alternate_and_sway_count
+243,t0004_1_0,to understand why,v136,Other-reference_t0006_12_0_oh_palm_up_side_forward
+244,t0004_1_1,Why is this happening to us?,v199,Quantification_t0009_10_0_oh_palm_up_side
+245,t0004_1_2,Why is it,v152,Other-reference_t0009_22_5_oh_palm_up_side_up
+246,t0004_1_3,more and more of us,v295,Symbolise_t0005_0_6_bh_palm_chest_rotate
+247,t0004_1_4,When I was,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+248,t0004_1_5,explaining that I had this feeling,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+249,t0004_1_6,leaking out of me,v264,Self-reference_t0004_1_6_oh_out_from_body
+250,t0004_3_0,All we need,v193,Quantification_t0008_0_1_bh_palm_up_show
+251,t0004_3_1,it's the same thing with different names,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+252,t0004_3_2,I felt much better,v008,Contrast_t0004_3_2_bh_palm_downward_strike
+253,t0004_3_3,this feeling of pain,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+254,t0004_4_0,higher and higher doses,v163,Progression_t0004_4_0_bh_palm_rotate_chest
+255,t0004_4_1,maximum possible,v077,Emphasis_t0008_25_0_oh_palmup_sideways
+256,t0004_4_2,story that's dominating,v193,Quantification_t0008_0_1_bh_palm_up_show
+257,t0004_4_3,why do you still feel like this?,v029,Discourse_t0004_4_3_bh_palm_up_chest_shake
+258,t0004_4_4,you're told to do,v070,Emphasis_t0007_23_3_bh_palm_facing_each_other_chest
+259,t0004_4_5,to get to the bottom of these two,v097,Enumeration_t0004_4_5_oh_palm_up_count_twice
+260,t0004_4_6,for a book,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+261,t0004_4_7,a big journey,v183,Quantification_t0004_4_7_bh_showing_big
+262,t0004_5_0,about what causes,v057,Emphasis_t0004_5_0_bh_clasped_side_push
+263,t0004_5_1,and crucially,v080,Emphasis_t0008_4_0_oh_thumb_index_pinch_forward
+264,t0004_5_2,have come through,v163,Progression_t0004_4_0_bh_palm_rotate_chest
+265,t0004_5_3,out the other side,v133,Other-reference_t0004_5_3_oh_palm_slant_outward
+266,t0004_5_4,all sorts of ways,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+267,t0004_5_5,a huge amount,v184,Quantification_t0004_5_5_bh_palm_down_push
+268,t0004_5_6,from the amazing people,v199,Quantification_t0009_10_0_oh_palm_up_side
+269,t0004_5_7,at the heart,v146,Other-reference_t0009_15_2_oh_pinch_forward_shake
+270,t0004_5_8,so far,v146,Other-reference_t0009_15_2_oh_pinch_forward_shake
+271,t0004_5_9,for nine different causes,v146,Other-reference_t0009_15_2_oh_pinch_forward_shake
+272,t0004_6_0,Your genes,v153,Other-reference_t0009_6_2_oh_pointing_side
+273,t0004_6_1,here are real brain,v315,Symbolise_t0007_18_1_oh_point_head
+274,t0004_6_2,But most of,v043,Emotion_t0008_7_0_oh_pinched_up
+275,t0004_6_3,proven to cause,v043,Emotion_t0008_7_0_oh_pinched_up
+276,t0004_6_4,are not in our,v119,Negation_t0008_10_0_oh_palm_slant_strike
+277,t0004_7_0,are factors,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+278,t0004_7_1,once you understand,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+279,t0004_7_2,very different set,v169,Progression_t0007_12_2_oh_pinch_rotate
+280,t0004_7_3,if you're,v153,Other-reference_t0009_6_2_oh_pointing_side
+281,t0004_7_4,"If, when you",v335,Temporal_reference_t0007_23_6_oh_semi_circle_outward
+282,t0004_7_5,you don't have any,v335,Temporal_reference_t0007_23_6_oh_semi_circle_outward
+283,t0004_8_0,very rarely get out,v225,Relativity_t0006_15_1_bh_palm_forward_push
+284,t0004_8_1,you're more likely,v193,Quantification_t0008_0_1_bh_palm_up_show
+285,t0004_8_2,a lot of the causes of,v185,Quantification_t0004_8_2_bh_palm_slant_count_side_to_side
+286,t0004_8_3,"Not all of them, but a lot",v009,Contrast_t0004_8_3_oh_side_show_twice
+287,t0004_8_4,Everyone here,v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+288,t0004_8_5,Obviously,v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+289,t0004_8_6,"You need food, you need water, you need shelter, you need clean air.",v110,Listing_t0004_8_6_oh_finger_count_thrice
+290,t0004_9_0,"away from you,",v215,Relativity_t0004_9_0_bh_palm_down_push_away_sideways
+291,t0004_9_1,But at the same time,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+292,t0004_9_2,You need to feel,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+293,t0004_9_3,You need to feel,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+294,t0004_9_4,you've got,v173,Progression_t0007_6_3_bh_palm_inward_shake
+295,t0004_10_0,this culture,v184,Quantification_t0004_5_5_bh_palm_down_push
+296,t0004_10_1,better than,v153,Other-reference_t0009_6_2_oh_pointing_side
+297,t0004_10_2,I'm glad,v263,Self-reference_t0004_10_2_oh_fist_chest_self
+298,t0004_10_3,less and less good,v161,Progression_t0004_10_3_bh_fist_together_strike_twice
+299,t0004_10_4,not the only thing,v054,Emphasis_t0004_10_4_bh_fist_together_strike
+300,t0004_10_5,keeps rising and rising,v071,Emphasis_t0007_3_0_oh_pinched_forward_shake
+301,t0004_12_0,they first introduced,v332,Temporal_reference_t0004_12_0_bh_fist_chest_rotate
+302,t0004_12_1,What do you mean?,v026,Discourse_t0004_12_1_bh_palm_up_sway_question
+303,t0004_12_2,about some kind of,v186,Quantification_t0005_0_2_bh_palm_up_sway
+304,t0004_14_0,But apparently,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+305,t0004_14_1,he refused to,v186,Quantification_t0005_0_2_bh_palm_up_sway
+306,t0004_14_2,all the symptoms,v183,Quantification_t0004_4_7_bh_showing_big
+307,t0004_14_3,This is when,v221,Relativity_t0005_7_2_oh_finger_point_other_side
+308,t0004_15_0,it was hard for him to see,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+309,t0004_15_1,perfectly understandable,v193,Quantification_t0008_0_1_bh_palm_up_show
+310,t0004_15_2,if we bought,v055,Emphasis_t0004_15_2_oh_palm_bring_inwards
+311,t0004_16_0,Within a couple,v068,Emphasis_t0006_8_2_oh_palm_slant_strike
+312,t0004_16_1,"So you see,",v138,Other-reference_t0007_23_1_oh_finger_point_audience
+313,t0004_16_2,that,v138,Other-reference_t0007_23_1_oh_finger_point_audience
+314,t0004_16_3,I was,v186,Quantification_t0005_0_2_bh_palm_up_sway
+315,t0004_18_0,it's just as important,v007,Contrast_t0004_18_0_bh_two_finger_frame
+316,t0004_18_1,"Hey, buddy",v027,Discourse_t0004_18_1_oh_finger_tap_down
+317,t0004_18_2,your job,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+318,t0004_18_3,to figure out,v185,Quantification_t0004_8_2_bh_palm_slant_count_side_to_side
+319,t0004_18_4,On the contrary,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+320,t0004_18_5,pull together,v224,Relativity_t0006_12_3_bh_palm_toward_each_other
+321,t0004_19_0,couple of years back,v333,Temporal_reference_t0004_19_0_oh_finger_point_back
+322,t0004_19_1,imbalances in the way,v075,Emphasis_t0007_9_3_bh_palm_shake_chest
+323,t0004_19_2,to me,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+324,t0004_19_3,goes deeper,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+325,t0004_21_0,we even begin,v028,Discourse_t0004_21_0_bh_palm_head_to_center_push
+326,t0004_21_1,Obviously,v199,Quantification_t0009_10_0_oh_palm_up_side
+327,t0004_21_2,about all the,v131,Other-reference_t0004_21_2_bh_palm_up_wave
+328,t0004_22_0,two of the causes,v100,Enumeration_t0006_4_3_oh_two_finger_forward
+329,t0004_22_1,two of the solutions,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+330,t0004_22_2,Here's the first,v096,Enumeration_t0004_22_2_oh_fist_one_thumb
+331,t0004_22_3,No longer close to anyone.,v337,Temporal_reference_t0008_8_1_oh_palm_inward_facing_step
+332,t0004_23_0,measurements of,v213,Relativity_t0004_23_0_bh_palm_down_shake
+333,t0004_23_1,who was at,v333,Temporal_reference_t0004_19_0_oh_finger_point_back
+334,t0004_24_0,One key reason,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+335,t0004_24_1,at one thing,v102,Enumeration_t0008_16_0_oh_finger_down_strike
+336,t0004_24_2,they were much better,v056,Emphasis_t0004_24_2_bh_palm_slant_center_push
+337,t0004_27_0,giving some relief,v196,Quantification_t0008_20_0_bh_palm_up_shake
+338,t0004_27_1,solve the problem,v162,Progression_t0004_27_1_oh_palm_slant_strike_step
+339,t0004_27_2,underlying problem,v056,Emphasis_t0004_24_2_bh_palm_slant_center_push
+340,t0004_27_3,I got to know,v265,Self-reference_t0004_27_3_bh_palm_chest_shake
+341,t0004_28_0,Don't worry,v201,Quantification_t0009_16_0_palm_down_sway
+342,t0004_28_1,to meet with a group,v199,Quantification_t0009_10_0_oh_palm_up_side
+343,t0004_28_2,not to talk about,v201,Quantification_t0009_16_0_palm_down_sway
+344,t0004_28_3,to figure out,v056,Emphasis_t0004_24_2_bh_palm_slant_center_push
+345,t0004_28_4,so you won't be lonely and you won't feel like life is pointless.,v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+346,t0004_29_0,The first time,v043,Emotion_t0008_7_0_oh_pinched_up
+347,t0004_29_1,they didn't know anything about,v199,Quantification_t0009_10_0_oh_palm_up_side
+348,t0004_29_2,an area behind,v132,Other-reference_t0004_29_2_bh_show_behind
+349,t0004_30_0,Why don't we make this,v193,Quantification_t0008_0_1_bh_palm_up_show
+350,t0004_30_1,the rhythms of,v169,Progression_t0007_12_2_oh_pinch_rotate
+351,t0004_32_0,spreading all over,v335,Temporal_reference_t0007_23_6_oh_semi_circle_outward
+352,t0004_32_1,having this thought,v315,Symbolise_t0007_18_1_oh_point_head
+353,t0004_33_0,so often,v056,Emphasis_t0004_24_2_bh_palm_slant_center_push
+354,t0004_33_1,everyone here,v182,Quantification_t0004_33_1_bh_palm_out_show_all
+355,t0004_33_2,You just,v239,Relativity_t0008_0_0_oh_palm_up_push
+356,t0004_33_3,Don't be,v215,Relativity_t0004_9_0_bh_palm_down_push_away_sideways
+357,t0004_33_4,"Be us, be we. Be part of a group.",v214,Relativity_t0004_33_4_bh_palm_inward_list
+358,t0005_0_0,has everybody,v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+359,t0005_0_1,be shocked,v201,Quantification_t0009_16_0_palm_down_sway
+360,t0005_0_2,an entire,v186,Quantification_t0005_0_2_bh_palm_up_sway
+361,t0005_0_3,we consider,v164,Progression_t0005_0_3_air_quotes
+362,t0005_0_4,off the face of the Earth,v121,Negation_t0008_1_1_bh_palm_flat_sideways
+363,t0005_0_5,moving much faster,v294,Symbolise_t0005_0_5_movement_side_to_side
+364,t0005_0_6,regulatory mechanisms,v295,Symbolise_t0005_0_6_bh_palm_chest_rotate
+365,t0005_2_0,break through the,v297,Symbolise_t0005_2_0_oh_slice
+366,t0005_3_0,two-part,v098,Enumeration_t0005_3_0_oh_point_twice
+367,t0005_3_1,that wants to chew,v298,Symbolise_t0005_3_1_chew
+368,t0005_4_0,everything else stays the same,v201,Quantification_t0009_16_0_palm_down_sway
+369,t0005_5_0,together,v220,Relativity_t0005_5_0_bh_palm_facing_towards
+370,t0005_5_1,go bouncing along,v299,Symbolise_t0005_5_1_bounce
+371,t0005_6_0,What does it do?,v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+372,t0005_6_1,two major,v100,Enumeration_t0006_4_3_oh_two_finger_forward
+373,t0005_6_2,a base drops out or a base is added,v187,Quantification_t0005_6_2_bh_palm_alternate_tilt
+374,t0005_6_3,It's an OK way,v064,Emphasis_t0006_13_1_oh_palm_slant_step
+375,t0005_7_0,In this,v061,Emphasis_t0005_7_0_bh_finger_point_audience
+376,t0005_7_1,if one,v099,Enumeration_t0005_7_1_oh_finger_slant_up
+377,t0005_7_2,can use the other,v221,Relativity_t0005_7_2_oh_finger_point_other_side
+378,t0005_9_0,the number of different,v035,Discourse_t0009_15_3_bh_rotate_forward
+379,t0005_9_1,we've been shoving,v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+380,t0005_9_2,put it exactly,v062,Emphasis_t0005_9_2_bh_finger_point_move_to_other_side
+381,t0005_9_3,it being cheap and it being easy.,v063,Emphasis_t0005_9_3_bh_finger_chest_rotate_twice
+382,t0005_10_0,And I,v085,Emphasis_t0009_16_2_bh_open_self_point
+383,t0005_10_1,going to explore,v165,Progression_t0005_10_1_bh_palm_down_push_away
+384,t0005_12_0,here or there,v135,Other-reference_t0005_12_0_oh_fist_alternate_rotate
+385,t0005_14_0,don't really know that much,v058,Emphasis_t0005_14_0_bh_pinch_forward_shake
+386,t0005_14_1,"For example,",v134,Other-reference_t0005_0_0_bh_palm_up_side_show
+387,t0005_14_2,some cells want to do one repair pathway and some cells would rather do the other,v187,Quantification_t0005_6_2_bh_palm_alternate_tilt
+388,t0005_14_3,into the,v217,Relativity_t0005_14_3_bh_palm_slant_side_push
+389,t0005_15_0,a whole,v325,Symbolise_t0009_1_2_symbolise_location_side_of_body
+390,t0005_15_1,a great story,v059,Emphasis_t0005_15_1_bh_palm_down_chest_rotate
+391,t0005_15_2,putting it back,v218,Relativity_t0005_15_2_bh_palm_alternate
+392,t0005_16_0,is a line of,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+393,t0005_16_1,to get into the,v296,Symbolise_t0005_16_1_bh_palm_slant_push
+394,t0005_17_0,a very small percentage,v235,Relativity_t0007_12_1_oh_show_small
+395,t0005_17_1,it ain't,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+396,t0005_18_0,a long way away,v219,Relativity_t0005_18_0_oh_palm_up_side_to_side
+397,t0005_18_1,"really, really important work",v060,Emphasis_t0005_18_1_bh_fist_side-shake
+398,t0005_18_2,making better,v060,Emphasis_t0005_18_1_bh_fist_side-shake
+399,t0005_19_0,flashier aspects,v059,Emphasis_t0005_15_1_bh_palm_down_chest_rotate
+400,t0005_19_1,being supported,v166,Progression_t0005_19_1_bh_palm_down_side_rotate
+401,t0006_0_0,soared through,v222,Relativity_t0006_0_0_oh_palm_down_diagonal_high
+402,t0006_0_1,a huge,v203,Quantification_t0009_4_2_bh_palm_outward
+403,t0006_0_2,all over,v188,Quantification_t0006_0_2_bh_palm_down_outward_sway
+404,t0006_0_3,"many different races, many different cultures, many different heritages",v111,Listing_t0006_0_3_bh_count_sway
+405,t0006_0_4,working together,v223,Relativity_t0006_0_4_bh_palm_bring_inward
+406,t0006_0_5,boldly go,v142,Other-reference_t0008_8_3_oh_palm_down_forward
+407,t0006_1_0,I am,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+408,t0006_1_1,boldly going,v142,Other-reference_t0008_8_3_oh_palm_down_forward
+409,t0006_1_2,new opportunities,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+410,t0006_1_3,I was,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+411,t0006_1_4,plunged into,v067,Emphasis_t0006_1_4_bh_palm_down_pounce
+412,t0006_2_0,swept up,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+413,t0006_2_1,simply because,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+414,t0006_2_2,grew and grew,v167,Progression_t0006_2_2_oh_palm_down_rotate
+415,t0006_2_3,all,v189,Quantification_t0006_2_3_oh_palm_slant_glide
+416,t0006_2_4,rounded up,v305,Symbolise_t0006_2_4_oh_rounded_up
+417,t0006_2_5,"no charges, with no trial, with no due process.",v112,Listing_t0006_2_5_bh_count_alternate_sway
+418,t0006_3_0,core pillar,v306,Symbolise_t0006_3_1_oh_show_pillar
+419,t0006_3_1,all disappeared,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+420,t0006_3_2,desert of Arizona,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+421,t0006_3_3,"Wyoming, Idaho, Utah, Colorado,",v112,Listing_t0006_2_5_bh_count_alternate_sway
+422,t0006_3_4,two of the most,v199,Quantification_t0009_10_0_oh_palm_up_side
+423,t0006_4_0,"my younger brother, my baby sister and me",v113,Listing_t0006_4_0_bh_alternate_other_self
+424,t0006_4_1,very early,v203,Quantification_t0009_4_2_bh_palm_outward
+425,t0006_4_2,looking out,v067,Emphasis_t0006_1_4_bh_palm_down_pounce
+426,t0006_4_3,two soldiers,v100,Enumeration_t0006_4_3_oh_two_finger_forward
+427,t0006_4_4,marching up,v229,Relativity_t0006_4_4_oh_inward
+428,t0006_4_5,on their rifles,v307,Symbolise_t0006_4_5_rifle
+429,t0006_5_0,banged on,v308,Symbolise_t0006_5_0_banged_on_door
+430,t0006_5_1,she had our baby,v309,Symbolise_t0006_5_1_baby_on_shoulder
+431,t0006_5_2,streaming down both her cheeks,v310,Symbolise_t0006_5_2_tears_down_cheeks
+432,t0006_6_0,into my memory,v311,Symbolise_t0006_6_0_into_brain
+433,t0006_6_1,if we,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+434,t0006_6_2,way across,v230,Relativity_t0006_6_2_oh_palm_glide
+435,t0006_6_3,rocking on,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+436,t0006_7_0,I still,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+437,t0006_7_1,that confined,v137,Other-reference_t0006_7_1_oh_palm_inwards
+438,t0006_7_2,the tall,v190,Quantification_t0006_7_2_oh_show_tall_height
+439,t0006_7_3,pointed at us,v312,Symbolise_t0006_7_3_gun_pointed_at_head
+440,t0006_7_4,that followed me,v231,Relativity_t0006_7_4_oh_palm_down_glide
+441,t0006_7_5,from my barrack to the latrine,v011,Contrast_t0006_7_5_bh_side_to_side
+442,t0006_7_6,me,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+443,t0006_8_0,I was,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+444,t0006_8_1,to understand,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+445,t0006_8_2,grotesquely,v068,Emphasis_t0006_8_2_oh_palm_slant_strike
+446,t0006_8_3,became my,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+447,t0006_8_4,line up,v232,Relativity_t0006_8_4_oh_palm_center_glide
+448,t0006_8_5,for me,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+449,t0006_8_6,in a mass,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+450,t0006_9_0,barbed-wire prison,v203,Quantification_t0009_4_2_bh_palm_outward
+451,t0006_9_1,became my,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+452,t0006_9_2,penniless,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+453,t0006_9_3,Everything,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+454,t0006_9_4,intense,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+455,t0006_12_0,read,v136,Other-reference_t0006_12_0_oh_palm_up_side_forward
+456,t0006_12_1,about the ideals,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+457,t0006_12_2,quite make,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+458,t0006_12_3,make that fit,v224,Relativity_t0006_12_3_bh_palm_toward_each_other
+459,t0006_13_0,couldn't find anything,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+460,t0006_13_1,"many, many",v064,Emphasis_t0006_13_1_oh_palm_slant_step
+461,t0006_13_2,was the one,v064,Emphasis_t0006_13_1_oh_palm_slant_step
+462,t0006_13_3,he understood,v064,Emphasis_t0006_13_1_oh_palm_slant_step
+463,t0006_13_4,our democracy,v251,Relativity_t0009_18_5_bh_palm_forward
+464,t0006_13_5,"can be as great as the people can be, but it is also as fallible as people are.",v010,Contrast_t0006_13_5_bh_alternate_up_down
+465,t0006_15_0,like all,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+466,t0006_15_1,rushed to,v225,Relativity_t0006_15_1_bh_palm_forward_push
+467,t0006_15_2,was outrageous,v247,Relativity_t0009_0_0_oh_palm_slant_strike
+468,t0006_15_3,was compounded,v247,Relativity_t0009_0_0_oh_palm_slant_strike
+469,t0006_15_4,that means citizen in the negative.,v076,Emphasis_t0008_23_2_oh_stepwise_forward
+470,t0006_16_0,away from us,v232,Relativity_t0006_8_4_oh_palm_center_glide
+471,t0006_16_1,imprisoned them,v251,Relativity_t0009_18_5_bh_palm_forward
+472,t0006_16_2,for a whole,v251,Relativity_t0009_18_5_bh_palm_forward
+473,t0006_16_3,manpower shortage,v203,Quantification_t0009_4_2_bh_palm_outward
+474,t0006_16_4,rounded us up,v300,Symbolise_t0006_16_4_rounded_us_up
+475,t0006_16_5,opened up,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+476,t0006_16_6,thousands of,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+477,t0006_16_7,put on the same uniform,v325,Symbolise_t0009_1_2_symbolise_location_side_of_body
+478,t0006_17_0,going to fight,v065,Emphasis_t0006_17_0_oh_fist_forward
+479,t0006_17_1,cherished the very ideal,v042,Emotion_t0007_8_1_oh_fist_up_shake
+480,t0006_17_2,should stand for,v065,Emphasis_t0006_17_0_oh_fist_forward
+481,t0006_17_3,being abrogated,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+482,t0006_17_4,by what was being done,v251,Relativity_t0009_18_5_bh_palm_forward
+483,t0006_17_5,All men are created equal,v064,Emphasis_t0006_13_1_oh_palm_slant_step
+484,t0006_17_6,they went to,v251,Relativity_t0009_18_5_bh_palm_forward
+485,t0006_17_7,a segregated,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+486,t0006_17_8,sent to,v222,Relativity_t0006_0_0_oh_palm_down_diagonal_high
+487,t0006_18_0,sent out,v227,Relativity_t0006_17_8_oh_palm_slant_strike
+488,t0006_18_1,the highest,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+489,t0006_18_2,of any,v119,Negation_t0008_10_0_oh_palm_slant_strike
+490,t0006_18_3,There is one,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+491,t0006_18_4,mountain hillside,v301,Symbolise_t0006_18_4_hillside
+492,t0006_18_5,three allied,v066,Emphasis_t0006_1_2_bh_palm_slant_show
+493,t0006_18_6,pounding away,v302,Symbolise_t0006_18_6_pound
+494,t0006_18_7,six months,v203,Quantification_t0009_4_2_bh_palm_outward
+495,t0006_19_0,called in,v305,Symbolise_t0006_2_4_oh_rounded_up
+496,t0006_19_1,backside of,v303,Symbolise_t0006_19_1_backside_cliff
+497,t0006_19_2,cliff,v303,Symbolise_t0006_19_1_backside_cliff
+498,t0006_19_3,backside,v303,Symbolise_t0006_19_1_backside_cliff
+499,t0006_19_4,would be impossible,v249,Relativity_t0009_15_1_bh_palm_down_side_push
+500,t0006_19_5,moonless,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+501,t0006_19_6,scaling,v304,Symbolise_t0006_19_6_scaling_wall
+502,t0006_19_7,a drop of,v303,Symbolise_t0006_19_1_backside_cliff
+503,t0006_19_8,in full combat gear.,v325,Symbolise_t0009_1_2_symbolise_location_side_of_body
+504,t0006_21_0,they took,v228,Relativity_t0006_21_0_oh_palm_down_pounce
+505,t0006_21_1,as the most,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+506,t0006_21_2,the entire,v226,Relativity_t0006_17_3_oh_palm_down_diagonal
+507,t0006_21_3,you,v138,Other-reference_t0007_23_1_oh_finger_point_audience
+508,t0006_23_0,They are,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+509,t0006_23_1,who understood,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+510,t0006_23_2,gave me,v267,Self-reference_t0006_23_2_oh_palm_facing_self_shake
+511,t0006_23_3,the struggles,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+512,t0006_23_4,but even more,v065,Emphasis_t0006_17_0_oh_fist_forward
+513,t0007_0_0,a long time,v203,Quantification_t0009_4_2_bh_palm_outward
+514,t0007_0_1,Yes!,v030,Discourse_t0007_0_1_bh_palm_up_upward
+515,t0007_1_0,moving,v175,Progression_t0008_16_1_bh_palm_up_rotate
+516,t0007_1_1,"immediate, long-lasting and protective",v115,Listing_t0008_23_0_bh_finger_to_finger_count_thrice
+517,t0007_1_2,rest of your life,v170,Progression_t0007_1_2_oh_finger_up_rotate_side
+518,t0007_1_3,on myself,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+519,t0007_3_0,a key structure,v071,Emphasis_t0007_3_0_oh_pinched_forward_shake
+520,t0007_4_0,has changed,v170,Progression_t0007_1_2_oh_finger_up_rotate_side
+521,t0007_4_1,were forming,v172,Progression_t0007_4_1_bh_palm_up_rotate_chest
+522,t0007_6_0,I experienced,v270,Self-reference_t0007_6_0_bh_palm_inward_up_down
+523,t0007_6_1,completely,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+524,t0007_6_2,at the height,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+525,t0007_6_3,pouring in,v173,Progression_t0007_6_3_bh_palm_inward_shake
+526,t0007_6_4,all of this,v196,Quantification_t0008_20_0_bh_palm_up_shake
+527,t0007_7_0,too much,v173,Progression_t0007_6_3_bh_palm_inward_shake
+528,t0007_7_1,listening,v072,Emphasis_t0007_7_1_oh_symbolise_listening
+529,t0007_7_2,my body,v041,Emotion_t0007_7_2_bh_palm_up_down
+530,t0007_7_3,many years,v073,Emphasis_t0007_7_3_bh_palm_inward_shake
+531,t0007_8_0,"Oh, my God",v073,Emphasis_t0007_7_3_bh_palm_inward_shake
+532,t0007_8_1,I'm never going to feel like,v042,Emotion_t0007_8_1_oh_fist_up_shake
+533,t0007_9_0,And that's what,v074,Emphasis_t0007_9_0_oh_forward_strike
+534,t0007_9_1,focused,v238,Relativity_t0007_9_1_bh_forward_twist
+535,t0007_9_2,everything,v200,Quantification_t0009_13_0_oh_palm_front_wave
+536,t0007_9_3,really,v075,Emphasis_t0007_9_3_bh_palm_shake_chest
+537,t0007_10_0,that's what kept me going,v168,Progression_t0007_10_0_bh_finger_rotate
+538,t0007_10_1,even lost,v233,Relativity_t0007_10_1_bh_palm_outward_sway
+539,t0007_10_2,fast-forward,v334,Temporal_reference_t0007_10_2_oh_hand_to_out
+540,t0007_10_3,went through,v234,Relativity_t0007_10_3_oh_finger_sway
+541,t0007_12_0,in me,v268,Self-reference_t0007_12_0_bh_finger_point_self
+542,t0007_12_1,put it together,v235,Relativity_t0007_12_1_oh_show_small
+543,t0007_12_2,all that,v169,Progression_t0007_12_2_oh_pinch_rotate
+544,t0007_12_3,changing my,v169,Progression_t0007_12_2_oh_pinch_rotate
+545,t0007_12_4,on myself,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+546,t0007_12_5,I went,v236,Relativity_t0007_12_5_bh_sway_side
+547,t0007_13_0,in myself,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+548,t0007_13_1,"Better mood, better energy, better memory, better attention",v115,Listing_t0008_23_0_bh_finger_to_finger_count_thrice
+549,t0007_13_2,how powerful,v069,Emphasis_t0007_13_2_bh_pinch_forward_shake
+550,t0007_13_3,eventually,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+551,t0007_13_4,completely shift,v012,Contrast_t0007_13_4_bh_show_shift
+552,t0007_13_5,several years,v172,Progression_t0007_4_1_bh_palm_up_rotate_chest
+553,t0007_13_6,three,v104,Enumeration_t0008_25_3_oh_three_finger_forward
+554,t0007_15_0,reaction times,v313,Symbolise_t0007_15_0_bh_outward_reaction
+555,t0007_15_1,catching that cup,v178,Progression_t0009_9_4_bh_palm_slant_forward_shake
+556,t0007_15_2,"very, very important.",v178,Progression_t0009_9_4_bh_palm_slant_forward_shake
+557,t0007_15_3,are transient,v020,Contrast_t0009_4_5_bh_palms_showout
+558,t0007_15_4,right after,v172,Progression_t0007_4_1_bh_palm_up_rotate_chest
+559,t0007_15_5,change your,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+560,t0007_15_6,long-lasting,v334,Temporal_reference_t0007_10_2_oh_hand_to_out
+561,t0007_16_0,increase its volume,v191,Quantification_t0007_16_0_bh_show_increase
+562,t0007_16_1,you and me.,v273,Self-reference_t0009_22_4_bh_palm_up_forward_then_self
+563,t0007_18_0,you're working out,v314,Symbolise_t0007_18_0_bh_working_out
+564,t0007_18_1,your hippocampus,v315,Symbolise_t0007_18_1_oh_point_head
+565,t0007_18_2,normal,v176,Progression_t0009_18_6_oh_palm_up_rotate_side
+566,t0007_19_0,over your,v020,Contrast_t0009_4_5_bh_palms_showout
+567,t0007_19_1,going to create,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+568,t0007_19_2,takes longer,v334,Temporal_reference_t0007_10_2_oh_hand_to_out
+569,t0007_19_3,have an effect,v083,Emphasis_t0009_12_3_bh_open_forward_shake
+570,t0007_21_0,get aerobic exercise in,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+571,t0007_21_1,your heart rate,v075,Emphasis_t0007_9_3_bh_palm_shake_chest
+572,t0007_21_2,very expensive,v171,Progression_t0007_21_2_oh_finger_side_rotate_circle
+573,t0007_21_3,walk around the block,v316,Symbolise_t0007_21_3_oh_finger_circle
+574,t0007_22_0,can be as good,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+575,t0007_22_1,you were going to,v150,Other-reference_t0009_22_0_oh_palm_down_side_up
+576,t0007_22_2,innermost,v237,Relativity_t0007_22_2_bh_pinch_toward_each_other
+577,t0007_22_3,can improve,v069,Emphasis_t0007_13_2_bh_pinch_forward_shake
+578,t0007_22_4,my goal,v269,Self-reference_t0007_22_4_bh_palm_self_up_down
+579,t0007_22_5,go beyond,v192,Quantification_t0007_6_1_bh_palm_inward_down_up
+580,t0007_23_0,the optimum,v082,Emphasis_t0008_8_4_oh_pinched_down_strike
+581,t0007_23_1,"for you,",v138,Other-reference_t0007_23_1_oh_finger_point_audience
+582,t0007_23_2,at your,v138,Other-reference_t0007_23_1_oh_finger_point_audience
+583,t0007_23_3,background,v070,Emphasis_t0007_23_3_bh_palm_facing_each_other_chest
+584,t0007_23_4,to maximize,v203,Quantification_t0009_4_2_bh_palm_outward
+585,t0007_23_5,today,v251,Relativity_t0009_18_5_bh_palm_forward
+586,t0007_23_6,rest of your life,v335,Temporal_reference_t0007_23_6_oh_semi_circle_outward
+587,t0007_23_7,to stand up,v317,Symbolise_t0007_23_7_bh_stand_up
+588,t0007_24_0,make sure,v031,Discourse_t0007_24_0_bh_finger_up_shake
+589,t0007_24_1,"Five, six, seven, eight",v101,Enumeration_t0007_24_1_oh_count
+590,t0007_24_2,"right, left, right, left.",v318,Symbolise_t0007_24_2_bh_right_left
+591,t0007_25_0,pull it down,v319,Symbolise_t0007_25_0_oh_pull_down
+592,t0007_25_1,"right and left, right and left",v318,Symbolise_t0007_24_2_bh_right_left
+593,t0007_25_2,And done!,v336,Temporal_reference_t0007_25_2_oh_palm_cut
+594,t0007_25_3,good job!,v040,Emotion_t0007_25_3_clap
+595,t0008_0_0,project out,v239,Relativity_t0008_0_0_oh_palm_up_push
+596,t0008_0_1,we're all,v193,Quantification_t0008_0_1_bh_palm_up_show
+597,t0008_0_2,look at,v320,Symbolise_t0008_0_2_symbolise_look_at
+598,t0008_1_0,won't,v120,Negation_t0008_1_0_bh_palm_facing_shake
+599,t0008_1_1,there's nothing,v121,Negation_t0008_1_1_bh_palm_flat_sideways
+600,t0008_3_0,zoom in,v243,Relativity_t0008_3_0_oh_thumb_index_pinch_forward
+601,t0008_4_0,a small,v080,Emphasis_t0008_4_0_oh_thumb_index_pinch_forward
+602,t0008_4_1,to accumulate,v244,Relativity_t0008_4_1_oh_palm_slant_forward
+603,t0008_6_0,"at this point,",v327,Temporal reference_t0008_6_0_oh_palm_up_pinch_forward
+604,t0008_6_1,unaware,v033,Discourse_t0008_7_1_bh_sway_sides
+605,t0008_6_2,a tipping point,v080,Emphasis_t0008_4_0_oh_thumb_index_pinch_forward
+606,t0008_7_0,Oh ...,v043,Emotion_t0008_7_0_oh_pinched_up
+607,t0008_7_1,Where did,v033,Discourse_t0008_7_1_bh_sway_sides
+608,t0008_7_2,all normal,v123,Negation_t0008_7_2_palm_facing_push
+609,t0008_8_0,you didn't,v081,Emphasis_t0008_8_0_oh_finger_shake_sideways
+610,t0008_8_1,After the,v337,Temporal_reference_t0008_8_1_oh_palm_inward_facing_step
+611,t0008_8_2,in your coat pocket,v323,Symbolise_t0008_8_2_symbolise_inside_pocket
+612,t0008_8_3,on the table,v142,Other-reference_t0008_8_3_oh_palm_down_forward
+613,t0008_8_4,find them,v082,Emphasis_t0008_8_4_oh_pinched_down_strike
+614,t0008_8_5,accumulate to,v198,Quantification_t0008_8_5_palm_down_up
+615,t0008_8_6,hyper-activated,v245,Relativity_t0008_8_6_bh_fist_side
+616,t0008_9_0,clearing away,v246,Relativity_t0008_9_0_oh_palm_self_rotate
+617,t0008_9_1,twist itself,v324,Symbolise_t0008_9_1_symbolise_twist
+618,t0008_9_2,massive,v197,Quantification_t0008_27_1_bh_palm_slant_outward
+619,t0008_10_0,not because,v119,Negation_t0008_10_0_oh_palm_slant_strike
+620,t0008_12_0,see-saw scale,v321,Symbolise_t0008_12_0_symbolise_see-saw
+621,t0008_12_1,pile,v240,Relativity_t0008_12_1_bh_palm_to_hand_place
+622,t0008_12_2,hits the floor,v241,Relativity_t0008_12_2_oh_palm_up_lift
+623,t0008_12_3,you are,v140,Other-reference_t0008_13_1_oh_palm_up_open_hand
+624,t0008_13_0,our moms and our dads,v139,Other-reference_t0008_13_0_bh_pinch_side_after_side
+625,t0008_13_1,If you're like,v140,Other-reference_t0008_13_1_oh_palm_up_open_hand
+626,t0008_13_2,tip your scale,v322,Symbolise_t0008_13_2_symbolise_uneven_scale
+627,t0008_15_0,So far,v033,Discourse_t0008_7_1_bh_sway_sides
+628,t0008_15_1,rinse,v174,Progression_t0008_15_1_bh_palm_close_rotate
+629,t0008_15_2,clearing away,v242,Relativity_t0008_15_2_oh_palm_pull_back
+630,t0008_16_0,A single,v102,Enumeration_t0008_16_0_oh_finger_down_strike
+631,t0008_16_1,feedback loop,v175,Progression_t0008_16_1_bh_palm_up_rotate
+632,t0008_16_2,tipping of that scale,v322,Symbolise_t0008_13_2_symbolise_uneven_scale
+633,t0008_16_3,all,v194,Quantification_t0008_16_3_bh_palm_up_sway
+634,t0008_18_0,haven't done any of them,v121,Negation_t0008_1_1_bh_palm_flat_sideways
+635,t0008_18_1,tipping point.,v195,Quantification_t0008_18_1_oh_palm_up_side
+636,t0008_19_0,scale arm,v322,Symbolise_t0008_13_2_symbolise_uneven_scale
+637,t0008_20_0,over a hundred trillion,v196,Quantification_t0008_20_0_bh_palm_up_shake
+638,t0008_20_1,a lot,v193,Quantification_t0008_0_1_bh_palm_up_show
+639,t0008_21_0,all over,v141,Other-reference_t0008_21_0_oh_palm_up_side
+640,t0008_21_1,physical checkups and cognitive tests,v114,Listing_t0008_21_1_bh_finger_to_palm_count_twice
+641,t0008_23_0,"more years of formal education, who have a high degree of literacy, who engage regularly in mentally stimulating activities,",v115,Listing_t0008_23_0_bh_finger_to_finger_count_thrice
+642,t0008_23_1,all have,v193,Quantification_t0008_0_1_bh_palm_up_show
+643,t0008_23_2,abundance and a redundancy,v076,Emphasis_t0008_23_2_oh_stepwise_forward
+644,t0008_24_0,about me,v271,Self-reference_t0008_24_0_oh_palm_pointed_self
+645,t0008_24_1,the only thing,v122,Negation_t0008_24_1_oh_palm_slant_cross
+646,t0008_25_0,"can't remember,",v077,Emphasis_t0008_25_0_oh_palmup_sideways
+647,t0008_25_1,But what if,v032,Discourse_t0008_25_1_oh_pinched_highlight
+648,t0008_25_2,four things,v103,Enumeration_t0008_25_2_oh_four_finger_forward
+649,t0008_25_3,three,v104,Enumeration_t0008_25_3_oh_three_finger_forward
+650,t0008_26_0,as rich,v078,Emphasis_t0008_26_0_bh_closed_down
+651,t0008_27_0,retrieve,v079,Emphasis_t0008_27_0_oh_thumb_index_pinch_slant_rotate
+652,t0008_27_1,all of this,v197,Quantification_t0008_27_1_bh_palm_slant_outward
+653,t0009_0_0,from our,v247,Relativity_t0009_0_0_oh_palm_slant_strike
+654,t0009_0_1,a first impression.,v034,Discourse_t0009_0_1_oh_finger_highlight
+655,t0009_0_2,poverty or by policy,v013,Contrast_t0009_0_2_bh_palms_flat
+656,t0009_0_3,couldn't afford,v143,Other-reference_t0009_0_3_oh_palm_down_bottom_up
+657,t0009_0_4,put them in,v145,Other-reference_t0009_13_1_oh_palm_down_foward_shake
+658,t0009_1_0,stay perfect,v088,Emphasis_t0009_26_2_oh_finger_down_shake
+659,t0009_1_1,her face,v272,Self-reference_t0009_1_1_oh_palm_flat_up_down
+660,t0009_1_2,"down the sides of her head,",v325,Symbolise_t0009_1_2_symbolise_location_side_of_body
+661,t0009_1_3,just emanated,v252,Relativity_t0009_1_3_bh_palm_forward_shake
+662,t0009_3_0,But by most,v147,Other-reference_t0009_18_3_oh_palm_down_side
+663,t0009_3_1,still be here,v330,Temporal reference_t0009_3_1_bh_palm_down_shake
+664,t0009_3_2,I believe,v037,Discourse_t0009_3_2_oh_finger_shake
+665,t0009_4_0,completely obsessed,v046,Emotion_t0009_4_0_bh_palm_down_shake
+666,t0009_4_1,the necessary,v089,Emphasis_t0009_4_1_oh_pinched_down_shake
+667,t0009_4_2,everything,v203,Quantification_t0009_4_2_bh_palm_outward
+668,t0009_4_3,being inspired,v018,Contrast_t0009_4_4_oh_pinched_forward
+669,t0009_4_4,getting started,v018,Contrast_t0009_4_4_oh_pinched_forward
+670,t0009_4_5,trying and doing,v019,Contrast_t0009_4_5_bh_moving_from_side_to_side
+671,t0009_6_0,could build,v177,Progression_t0009_6_0_bh_palm_bottom_up_shake
+672,t0009_6_1,learn to face,v256,Relativity_t0009_6_1_oh_palm_facing_wave
+673,t0009_6_2,to go out,v153,Other-reference_t0009_6_2_oh_pointing_side
+674,t0009_7_0,"Now,",v331,Temporal reference_t0009_7_0_oh_palm_front_up_shake
+675,t0009_7_1,unfocused,v341,Uncertainty_t0009_7_1_oh_palm_front_up_forward
+676,t0009_7_2,squirm in his chair,v177,Progression_t0009_6_0_bh_palm_bottom_up_shake
+677,t0009_7_3,not quite sure,v342,Uncertainty_t0009_7_3_bh_palm_flat_inward_rotate
+678,t0009_8_0,negotiated,v033,Discourse_t0008_7_1_bh_sway_sides
+679,t0009_8_1,anywhere,v147,Other-reference_t0009_18_3_oh_palm_down_side
+680,t0009_8_2,my,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+681,t0009_8_3,inside his,v257,Relativity_t0009_8_3_oh_finger_point_down_rotate
+682,t0009_8_4,we were still,v090,Emphasis_t0009_8_4_oh_flat_forward_shake
+683,t0009_9_0,host a mock,v044,Emotion_t0009_12_5_oh_finger_shake_forward
+684,t0009_9_1,"Barack Obama, Hillary Clinton or John McCain.",v117,Listing_t0009_9_1_bh_palm_count_thrice
+685,t0009_9_2,were obvious,v038,Discourse_t0009_9_2_bh_flat_forward_shake
+686,t0009_9_3,one student,v105,Enumeration_t0009_9_3_oh_finger_forward_twice_strike
+687,t0009_9_4,finally decided,v178,Progression_t0009_9_4_bh_palm_slant_forward_shake
+688,t0009_9_5,stunned all of us,v047,Emotion_t0009_9_5_bh_finger_shake_sideways
+689,t0009_10_0,the entire,v199,Quantification_t0009_10_0_oh_palm_up_side
+690,t0009_10_1,a standing ovation,v328,Temporal reference_t0009_10_1_oh_palm_forward_down_shake
+691,t0009_12_0,can correct,v248,Relativity_t0009_12_0_oh_palm_down_shake
+692,t0009_12_1,in particular,v329,Temporal reference_t0009_12_1_bh_palm_pointing_touching_at_tip
+693,t0009_12_2,plain old,v121,Negation_t0008_1_1_bh_palm_flat_sideways
+694,t0009_12_3,my approach,v083,Emphasis_t0009_12_3_bh_open_forward_shake
+695,t0009_12_4,that she herself,v144,Other-reference_t0009_12_4_oh_palm_slant_down_shake
+696,t0009_12_5,from her eyes,v045,Emotion_t0009_21_1_oh_palm_slant_forward
+697,t0009_13_0,The entire,v200,Quantification_t0009_13_0_oh_palm_front_wave
+698,t0009_13_1,a little girl,v145,Other-reference_t0009_13_1_oh_palm_down_foward_shake
+699,t0009_15_0,too much,v084,Emphasis_t0009_15_0_oh_finger_forward_strike
+700,t0009_15_1,not rooted,v249,Relativity_t0009_15_1_bh_palm_down_side_push
+701,t0009_15_2,some people,v146,Other-reference_t0009_15_2_oh_pinch_forward_shake
+702,t0009_15_3,our preferred,v035,Discourse_t0009_15_3_bh_rotate_forward
+703,t0009_16_0,all the while,v201,Quantification_t0009_16_0_palm_down_sway
+704,t0009_16_1,some of us,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+705,t0009_16_2,our,v085,Emphasis_t0009_16_2_bh_open_self_point
+706,t0009_16_3,all because,v250,Relativity_t0009_16_3_oh_palm_side_push
+707,t0009_18_0,every time,v036,Discourse_t0009_18_0_oh_hand_shake
+708,t0009_18_1,watch,v044,Emotion_t0009_12_5_oh_finger_shake_forward
+709,t0009_18_2,enter,v251,Relativity_t0009_18_5_bh_palm_forward
+710,t0009_18_3,sit,v147,Other-reference_t0009_18_3_oh_palm_down_side
+711,t0009_18_4,shopped,v014,Contrast_t0009_18_4_oh_flat_aside
+712,t0009_18_5,go in,v251,Relativity_t0009_18_5_bh_palm_forward
+713,t0009_18_6,assuming that,v176,Progression_t0009_18_6_oh_palm_up_rotate_side
+714,t0009_18_7,and therefore,v033,Discourse_t0008_7_1_bh_sway_sides
+715,t0009_19_0,gesture toward my,v148,Other-reference_t0009_19_0_oh_palm_up_diagonal
+716,t0009_20_0,getting a good deal,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+717,t0009_20_1,giving me,v274,Self-reference_t0009_8_2_bh_palm_flat_self
+718,t0009_20_2,to show up,v253,Relativity_t0009_20_2_bh_palm_up_rotate
+719,t0009_20_3,no matter,v086,Emphasis_t0009_20_3_oh_flat_aside_shake
+720,t0009_21_0,traveled to,v250,Relativity_t0009_16_3_oh_palm_side_push
+721,t0009_21_1,I swear to you,v044,Emotion_t0009_12_5_oh_finger_shake_forward
+722,t0009_22_0,They remind me,v150,Other-reference_t0009_22_0_oh_palm_down_side_up
+723,t0009_22_1,will not,v124,Negation_t0009_22_1_oh_palm_aside_push
+724,t0009_22_2,just her,v151,Other-reference_t0009_22_2_bh_palm_self
+725,t0009_22_3,propped up,v254,Relativity_t0009_22_3_bh_palm_up_shake
+726,t0009_22_4,if I am,v273,Self-reference_t0009_22_4_bh_palm_up_forward_then_self
+727,t0009_22_5,you,v152,Other-reference_t0009_22_5_oh_palm_up_side_up
+728,t0009_23_0,run down,v255,Relativity_t0009_23_0_oh_palm_down_diagonal
+729,t0009_25_0,"Permission, community, curiosity",v116,Listing_t0009_25_0_bh_open_closed_count_thrice
+730,t0009_25_1,all of these,v202,Quantification_t0009_25_1_bh_palm_outward_shake
+731,t0009_25_2,on the outside,v015,Contrast_t0009_25_2_oh_finger_forward
+732,t0009_25_3,on the inside,v016,Contrast_t0009_25_3_oh_other_self
+733,t0009_26_0,anything other than,v017,Contrast_t0009_26_0_bh_flat_forward_shake
+734,t0009_26_1,that kind of,v087,Emphasis_t0009_26_1_oh_finger_point_forward
+735,t0009_26_2,exactly,v088,Emphasis_t0009_26_2_oh_finger_down_shake
+736,t0010_0_0,"So, this",v136,Other-reference_t0006_12_0_oh_palm_up_side_forward
+737,t0010_1_0,from deciding to full-blown planning,v022,Contrast_t0010_1_0_oh_palm_down_side_to_side
+738,t0010_1_1,this close,v235,Relativity_t0007_12_1_oh_show_small
+739,t0010_1_2,And after the fact,v068,Emphasis_t0006_8_2_oh_palm_slant_strike
+740,t0010_1_3,that's what,v093,Emphasis_t0010_1_3_oh_ily
+741,t0010_1_4,element of,v039,Emotion_t0006_23_0_bh_palm_forward_strike
+742,t0010_1_5,Many normal,v215,Relativity_t0004_9_0_bh_palm_down_push_away_sideways
+743,t0010_1_6,major,v136,Other-reference_t0006_12_0_oh_palm_up_side_forward
+744,t0010_3_0,But that is,v043,Emotion_t0008_7_0_oh_pinched_up
+745,t0010_4_0,spread like wildfire,v201,Quantification_t0009_16_0_palm_down_sway
+746,t0010_4_1,mental toughness,v149,Other-reference_t0009_20_0_oh_hand_rotate_step
+747,t0010_6_0,That later,v142,Other-reference_t0008_8_3_oh_palm_down_forward
+748,t0010_6_1,"many, many things.",v203,Quantification_t0009_4_2_bh_palm_outward
+749,t0010_7_0,our,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+750,t0010_7_1,yourself,v154,Other-reference_t0010_7_1_oh_finger_side_strike
+751,t0010_7_2,what you can control from what you cannot control,v024,Contrast_t0010_7_2_oh_palm_side_to_side
+752,t0010_8_0,"very, very high",v145,Other-reference_t0009_13_1_oh_palm_down_foward_shake
+753,t0010_9_0,one,v099,Enumeration_t0005_7_1_oh_finger_slant_up
+754,t0010_9_1,two,v100,Enumeration_t0006_4_3_oh_two_finger_forward
+755,t0010_9_2,walked out,v260,Relativity_t0010_9_2_oh_palm_rotate_away
+756,t0010_11_0,on simplicity,v091,Emphasis_t0010_11_0_oh_palm_up_downward_strike
+757,t0010_11_1,find a quote,v034,Discourse_t0009_0_1_oh_finger_highlight
+758,t0010_12_0,My problem,v266,Self-reference_t0006_1_0_oh_palm_flat_self
+759,t0010_14_0,stepping away,v258,Relativity_t0010_14_0_oh_palm_side_to_side
+760,t0010_14_1,to go to,v259,Relativity_t0010_14_1_oh_palm_other_side
+761,t0010_14_2,either remove myself as a bottleneck in the business or shut it down,v021,Contrast_t0010_14_2_oh_side_to_side_twice
+762,t0010_14_3,take that step,v247,Relativity_t0009_0_0_oh_palm_slant_strike
+763,t0010_15_0,two examples,v100,Enumeration_t0006_4_3_oh_two_finger_forward
+764,t0010_15_1,Number two,v106,Enumeration_t0010_15_1_oh_two_finger_thumb_index
+765,t0010_16_0,a little bit,v235,Relativity_t0007_12_1_oh_show_small
+766,t0010_17_0,So if,v124,Negation_t0009_22_1_oh_palm_aside_push
+767,t0010_17_1,little bit,v235,Relativity_t0007_12_1_oh_show_small
+768,t0010_17_2,the first case,v092,Emphasis_t0010_17_2_oh_palm_facing_outward_highlight
+769,t0010_18_0,"I could call a friend who is a lawyer or ask, say, a professor of law what they would recommend, who I should talk to",v118,Listing_t0010_18_0_oh_finger_count_twice_then_palm
+770,t0010_19_0,otherwise?,v077,Emphasis_t0008_25_0_oh_palmup_sideways
+771,t0010_20_0,should ask yourself,v141,Other-reference_t0008_21_0_oh_palm_up_side
+772,t0010_20_1,action or decision,v021,Contrast_t0010_14_2_oh_side_to_side_twice
+773,t0010_20_2,further out,v338,Temporal_reference_t0010_20_2_oh_palm_wave_twice
+774,t0010_21_0,"I was self-medicating, my business was going to implode at any moment at all times, if I didn't step away. My relationships were fraying or failing.",v118,Listing_t0010_18_0_oh_finger_count_twice_then_palm
+775,t0010_22_0,one to 10,v023,Contrast_t0010_22_0_oh_palm_slant_strike_side_to_side
+776,t0010_22_1,one to three,v343,Uncertainty_t0010_22_1_oh_palm_inward_approximate
+777,t0010_23_0,around the world,v216,Relativity_t0004_9_1_oh_pinched_down_highlight
+778,t0010_23_1,at least once,v044,Emotion_t0009_12_5_oh_finger_shake_forward
+779,t0010_25_0,violently suppressed,v021,Contrast_t0010_14_2_oh_side_to_side_twice
+780,t0010_27_0,punchline coming,v107,Enumeration_t0010_27_0_oh_one_finger_lift_up
+781,t0010_27_1,most important decisions,v094,Emphasis_t0010_27_1_oh_palm_half_angle_upwards
+782,t0010_29_0,own head,v326,Symbolise_t0010_29_0_oh_finger_point_head
+783,t0010_29_1,other people,v170,Progression_t0007_1_2_oh_finger_up_rotate_side
